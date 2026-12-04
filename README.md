@@ -1,25 +1,12 @@
 <p align="center">
-  <a href="https://thatsanshuman.netlify.app/">
-    <img src="assets/hero-banner.svg" width="860" alt="ANSHU — Creative Developer, AI & 3D Builder, Gym & Personal Trainer" />
-  </a>
+  <a href="https://thatsanshuman.netlify.app/"><img src="assets/hero-banner.svg" width="860" alt="ANSHU — Creative Developer, AI & 3D Builder, Gym & Personal Trainer" /></a>
 </p>
 
 <p align="center">
-  <a href="https://thatsanshuman.netlify.app/">
-    <img src="https://img.shields.io/badge/3D_Portfolio-thatsanshuman.netlify.app-2fd187?style=for-the-badge&logo=three.js&logoColor=04130b&labelColor=0d1117" alt="3D Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://lyricpulse.vercel.app">
-    <img src="https://img.shields.io/badge/LyricPulse-Live_Demo-36d6ff?style=for-the-badge&logo=musicbrainz&logoColor=04130b&labelColor=0d1117" alt="LyricPulse Live Demo" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AmIAnshu/SoundSticker/releases">
-    <img src="https://img.shields.io/badge/SoundSticker-Android_%26_Web-818cf8?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=0d1117" alt="SoundSticker Releases" />
-  </a>
-  &nbsp;
-  <a href="mailto:anshu.charles1947@gmail.com">
-    <img src="https://img.shields.io/badge/Say_Hello-Email_Me-f5c451?style=for-the-badge&logo=gmail&logoColor=04130b&labelColor=0d1117" alt="Email Anshu" />
-  </a>
+  <a href="https://thatsanshuman.netlify.app/"><img src="https://img.shields.io/badge/3D_Portfolio-A--01_Console-2fd187?style=for-the-badge&logo=threedotjs&logoColor=2fd187&labelColor=0d1117" alt="3D Portfolio" /></a>
+  <a href="https://lyricpulse.vercel.app"><img src="https://img.shields.io/badge/LyricPulse-Live_Demo-36d6ff?style=for-the-badge&logo=musicbrainz&logoColor=36d6ff&labelColor=0d1117" alt="LyricPulse Live Demo" /></a>
+  <a href="https://github.com/AmIAnshu/SoundSticker/releases"><img src="https://img.shields.io/badge/SoundSticker-Android_%26_Web-818cf8?style=for-the-badge&logo=android&logoColor=818cf8&labelColor=0d1117" alt="SoundSticker Releases" /></a>
+  <a href="mailto:anshu.charles1947@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-f5c451?style=for-the-badge&logo=gmail&logoColor=f5c451&labelColor=0d1117" alt="Email Anshu" /></a>
 </p>
 
 ---
