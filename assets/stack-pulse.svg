@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="Anshu — Build Loop and Tech Stack Circuit">
+  <defs>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2fd187"/>
+      <stop offset="35%" stop-color="#36d6ff"/>
+      <stop offset="70%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f5c451"/>
+    </linearGradient>
+    <clipPath id="stClip">
+      <rect x="2" y="2" width="856" height="180" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, Monaco, ui-monospace, monospace;
+      white-space: pre;
+    }
+    .lbl { font-size: 10px; font-weight: 700; letter-spacing: 0.8px; }
+    .val { font-size: 11px; fill: #c9d1d9; }
+  </style>
+
+  <g clip-path="url(#stClip)">
+    <rect x="0" y="0" width="860" height="184" fill="#0b1016"/>
+
+    <!-- Top Animated Build Loop: IDEA -> LEARN -> BUILD -> SHIP -->
+    <text x="26" y="27" class="mono" font-size="10" font-weight="700" fill="#8b949e" letter-spacing="1.2">HOW I WORK // BUILD PIPELINE</text>
+
+    <!-- Circuit track line -->
+    <line x1="110" y1="58" x2="750" y2="58" stroke="#1e2d3d" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <line x1="110" y1="58" x2="750" y2="58" stroke="url(#pipeGrad)" stroke-width="2.5" stroke-opacity="0.45"/>
+
+    <!-- Travelling glowing energy pulse along pipeline -->
+    <circle cy="58" r="5" fill="#ffffff">
+      <animate attributeName="cx" values="110;750" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.1;0.9;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="58" r="10" fill="#36d6ff" opacity="0.32">
+      <animate attributeName="cx" values="110;750" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Node 1: IDEA -->
+    <g transform="translate(26, 40)">
+      <rect x="0" y="0" width="166" height="36" rx="10" fill="#091f17" stroke="#2fd187" stroke-width="1.2"/>
+      <text x="83" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#9dffcf">01 · IDEA</text>
+    </g>
+
+    <!-- Node 2: LEARN -->
+    <g transform="translate(238, 40)">
+      <rect x="0" y="0" width="166" height="36" rx="10" fill="#091e2c" stroke="#36d6ff" stroke-width="1.2"/>
+      <text x="83" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#bae6fd">02 · LEARN</text>
+    </g>
+
+    <!-- Node 3: BUILD -->
+    <g transform="translate(450, 40)">
+      <rect x="0" y="0" width="166" height="36" rx="10" fill="#131630" stroke="#818cf8" stroke-width="1.2"/>
+      <text x="83" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#c7d2fe">03 · BUILD</text>
+    </g>
+
+    <!-- Node 4: SHIP -->
+    <g transform="translate(662, 40)">
+      <rect x="0" y="0" width="172" height="36" rx="10" fill="#211b0c" stroke="#f5c451" stroke-width="1.2"/>
+      <text x="86" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#fef08a">04 · SHIP</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="26" y1="92" x2="834" y2="92" stroke="#1b2634" stroke-width="1"/>
+
+    <!-- Bottom Clean Stack Matrix (4 columns) -->
+    <g transform="translate(26, 112)">
+      <text x="0" y="0"  class="mono lbl" fill="#2fd187">LANGUAGES</text>
+      <text x="0" y="22" class="mono val">JavaScript · TypeScript</text>
+      <text x="0" y="40" class="mono val">Python · C# · Kotlin · Luau</text>
+    </g>
+
+    <g transform="translate(238, 112)">
+      <text x="0" y="0"  class="mono lbl" fill="#36d6ff">FRAMEWORKS &amp; 3D</text>
+      <text x="0" y="22" class="mono val">React · React Native · Vite</text>
+      <text x="0" y="40" class="mono val">Three.js · FastAPI · Avalonia</text>
+    </g>
+
+    <g transform="translate(468, 112)">
+      <text x="0" y="0"  class="mono lbl" fill="#818cf8">PLATFORMS &amp; DATA</text>
+      <text x="0" y="22" class="mono val">Android · Chrome MV3 · .NET</text>
+      <text x="0" y="40" class="mono val">MongoDB · SkiaSharp · Expo</text>
+    </g>
+
+    <g transform="translate(684, 112)">
+      <text x="0" y="0"  class="mono lbl" fill="#f5c451">AI &amp; MOTION</text>
+      <text x="0" y="22" class="mono val">Claude · Gemini · GPT</text>
+      <text x="0" y="40" class="mono val">After Effects · Roblox</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="856" height="180" rx="14" fill="none" stroke="#23303d" stroke-width="1.5"/>
+</svg>
